@@ -86,7 +86,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         let new_coin = document.createElement("button");
                         new_coin.className = "coin-button normal";
                         new_coin.setAttribute("form", "")
-                        new_coin.innerHTML = '<img src="normal_coin.webp"></img>';
+                        new_coin.innerHTML = '<img src="/assets/normal_coin.webp"></img>';
                         new_coin.addEventListener("click", (e) => {
                             toggleCircleColor(e);
                             undisableButton(e); 
@@ -113,10 +113,10 @@ document.addEventListener("DOMContentLoaded", () => {
         
         if (clicked_element.classList.contains("coin-button")) {
             if (clicked_element.classList.contains("normal")) {
-                clicked_element.innerHTML = '<img src="unbreakable_coin.webp"></img>';
+                clicked_element.innerHTML = '<img src="/assets/unbreakable_coin.webp"></img>';
                 clicked_element.className = "coin-button red";
             } else {
-                clicked_element.innerHTML = '<img src="normal_coin.webp"></img>';
+                clicked_element.innerHTML = '<img src="/assets/normal_coin.webp"></img>';
                 clicked_element.className = "coin-button normal";
             }
         }
