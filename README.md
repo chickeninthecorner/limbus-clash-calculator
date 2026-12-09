@@ -2,7 +2,7 @@
 
 This tool is used to calculate the win rates, tie rates, and lose rates of a clash in Limbus Company.
 
-Access it [here](https://chickeninthecorner.github.io/limbus-clash-calculator-old/).
+Access it [here](https://chickeninthecorner.github.io/limbus-clash-calculator/).
 
 ![](https://github.com/user-attachments/assets/10fd89b4-199b-45e3-aacd-848daf49bda9)
 
